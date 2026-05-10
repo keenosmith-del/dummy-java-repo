@@ -10,8 +10,8 @@ public class Calculator {
 
     Scanner input = new Scanner(System.in);
 
-    int n1;
-    int n2;
+    int firstNumber;
+    int secondNumber;
     int choice;
 
     System.out.println("Simple Calculator");
@@ -22,18 +22,18 @@ public class Calculator {
     choice = input.nextInt();
 
     System.out.print("Enter first number: ");
-    n1 = input.nextInt();
+    firstNumber = input.nextInt();
 
     System.out.print("Enter second number: ");
-    n2 = input.nextInt();
+    secondNumber = input.nextInt();
 
     if (choice == 1) {
 
-      System.out.println("Answer: " + add(n1, n2));
+      System.out.println("Answer: " + add(firstNumber, secondNumber));
 
     } else if (choice == 2) {
 
-      System.out.println("Answer: " + subtract(n1, n2));
+      System.out.println("Answer: " + subtract(firstNumber, secondNumber));
 
     } else {
 
