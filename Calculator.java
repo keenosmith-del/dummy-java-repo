@@ -43,11 +43,17 @@ public class Calculator {
     input.close();
   }
 
+  /*
+   * Adds two numbers
+   */
   public static int add(int a, int b) {
 
     return a + b;
   }
 
+  /*
+   * Subtracts two numbers
+   */
   public static int subtract(int a, int b) {
 
     return a - b;
